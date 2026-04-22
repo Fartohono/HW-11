@@ -1,8 +1,10 @@
 .button{
-border-top: 15px;
-border-right: 10px;
-border-bottom: 20px;
-border-left: 10x;
+width: 350px;
+height: 220px;
+padding-top: 15px;
+padding-right: 10px;
+padding-bottom: 20px;
+padding-left: 10px;
 margin-bottom: 30px;
 border: 2px dashed red;
 background-color: green;
